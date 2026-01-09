@@ -105,14 +105,14 @@ SalePrice = β₀ + β₁(Gr_Liv_Area) + β₂(Garage_Area)
 ```
 
 **Coefficients**:
-- **Intercept (β₀)**: $[-5059.45]
-- **Gr_Liv_Area (β₁)**: $[78.69] per sq ft
-- **Garage_Area (β₂)**: $[141.15] per sq ft
+- **Intercept (β₀)**: $-5059.45
+- **Gr_Liv_Area (β₁)**: $78.69 per sq ft
+- **Garage_Area (β₂)**: $141.15 per sq ft
 
 **Performance Metrics**:
-- **MSE**: [2634371879.69]
-- **RMSE**: $[51326.13]
-- **R² Score**: [0.64]
+- **MSE**: 2634371879.69
+- **RMSE**: $51326.13
+- **R² Score**: 0.64
 
 **Interpretation**:
 These coefficients highlight the significant impact of both features on the Sale Price of homes in the Ames dataset. Sales price is more sensitive to changes in ground living area than garage area, as indicated by the larger coefficient. Based upon the median value predictions, ground living area has a more significant impact on sale price compared to garage area.
